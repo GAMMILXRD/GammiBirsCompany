@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gammi Birs Company</title>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <style>
+    :root {
+      --main-bg: #f6f0ff;
+      --accent-color: #c9a3ff;
+      --button-color: #b48ce0;
+      --button-hover: #d6bbff;
+      --text-color: #4b3b61;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Rubik', sans-serif;
+      background-color: var(--main-bg);
+      color: var(--text-color);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 600px;
+      background: white;
+      border-radius: 20px;
+      padding: 40px;
+      box-shadow: 0 0 30px rgba(200, 150, 255, 0.2);
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeIn 1.2s ease-out forwards;
+    }
+
+    @keyframes fadeIn {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 1.2rem;
+      margin-bottom: 30px;
+    }
+
+    .button {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      background-color: var(--button-color);
+      color: white;
+      text-decoration: none;
+      padding: 15px 25px;
+      border-radius: 12px;
+      font-size: 1.1rem;
+      margin: 10px 0;
+      transition: background-color 0.3s ease, transform 0.2s ease;
+    }
+
+    .button:hover {
+      background-color: var(--button-hover);
+      transform: scale(1.03);
+    }
+
+    .button i {
+      font-size: 1.2rem;
+    }
+
+    .footer {
+      margin-top: 30px;
+      font-size: 0.9rem;
+      color: #999;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Gammi Birs Company</h1>
+    <p>Следи за стримами, новостями и общайся с нами в Discord 💜</p>
+
+    <a href="https://t.me/+ke8zdzyGC5o2OTZi" class="button" target="_blank">
+      <i class="fab fa-telegram-plane"></i> Telegram канал
+    </a>
+
+    <a href="https://www.twitch.tv/gammi_birs" class="button" target="_blank">
+      <i class="fab fa-twitch"></i> Twitch стримы
+    </a>
+
+    <a href="https://discord.gg/ZzxDwqMBY6" class="button" target="_blank">
+      <i class="fab fa-discord"></i> Discord сервер
+    </a>
+
+    <div class="footer">© 2025 Gammi Birs Company</div>
+  </div>
+</body>
+</html>
